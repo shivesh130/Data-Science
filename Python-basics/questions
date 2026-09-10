@@ -1,0 +1,50 @@
+How would you identify and fix a mutable default argument bug in a production Python function?
+Explain the difference between assignment, shallow copy, and deep copy with a nested business object.
+How would you implement equality for a custom class based on business identity rather than object identity?
+How would you design an immutable configuration object in Python?
+Explain Python's LEGB scope rule and analyze a case involving global, nonlocal, and local variables.
+When would you use __slots__ in a production application, and what are its limitations?
+How would you implement a thread-safe class-level counter when thousands of objects may be created concurrently?
+How would you implement a Singleton in Python, and why might Singleton be a poor architectural choice?
+How would you implement dependency injection in a Python service class?
+How would you design constructor-level validation for a production Employee class?
+How would you design a hotel booking system using Hotel, Room, Customer, Booking, and Payment classes?
+How would you design a polymorphic booking system supporting flight, hotel, and bus bookings?
+How would you design an abstract payment gateway supporting multiple payment providers?
+How would you design a notification system supporting Email, SMS, WhatsApp, and Push notifications?
+How would you implement polymorphic salary calculation for Developer, Manager, HR, and Accountant classes?
+How would you design a scalable role-based access-control system without large if/elif chains?
+How would you design an inventory system that handles purchase, sale, return, transfer, and stock adjustment operations?
+How would you design an e-commerce cart using composition rather than excessive inheritance?
+How would you design a banking system with different account types and account-specific business rules?
+How would you design an ATM system using proper OOP principles and exception handling?
+How does Python's Method Resolution Order work in multiple inheritance?
+How would you solve the diamond inheritance problem using cooperative multiple inheritance and super()?
+How would you enforce that every subclass implements a particular method?
+How would you design an abstract payment processor using ABC and @abstractmethod?
+How would you implement duck typing for multiple report-generation classes?
+How would you implement operator overloading for a Money class while preventing invalid currency operations?
+How would you create a custom collection class that supports indexing, iteration, len(), and membership testing?
+How would you implement a custom context manager for database transactions?
+How would you design a custom exception hierarchy for a large Python application?
+How would you preserve the original exception information when converting low-level exceptions into application-specific exceptions?
+How would you implement the Repository Pattern for a Python application?
+How would you separate Controller, Service, Repository, Payment, and Notification responsibilities in a Python backend?
+How would you implement a Factory Pattern for dynamically creating different payment processors?
+How would you implement the Strategy Pattern for multiple discount calculation algorithms?
+How would you implement the Observer Pattern for order-status notifications?
+How would you refactor a class that handles salary calculation, database operations, email, PDF generation, and logging according to SRP?
+How would you redesign a payment system according to the Open/Closed Principle?
+How would you identify and fix a Liskov Substitution Principle violation in a Python inheritance hierarchy?
+How would you apply the Dependency Inversion Principle to a payment-processing service?
+How would you refactor a 500-line OrderManager class into a maintainable production architecture?
+How would you implement a thread-safe bank-transfer system that prevents race conditions and inconsistent balances?
+How would you implement a thread-safe Singleton when multiple threads attempt to create the object simultaneously?
+How would you implement an LRU cache with average O(1) get() and put() operations without using functools.lru_cache?
+How would you design a thread-safe rate limiter supporting multiple users?
+How does Python manage object lifecycle, reference counting, cyclic garbage collection, and object destruction?
+How would you diagnose and fix a memory leak caused by an unbounded global cache?
+How would you design a plugin architecture where new plugins can be added without modifying the core application?
+How would you design an event-driven order-processing system where multiple handlers can subscribe to the same event?
+How would you design a production-grade booking engine that prevents two users from booking the same room for overlapping dates?
+How would you architect a complete Travel and Hotel Booking Platform so that Train Booking, Bus Booking, Car Rental, and Holiday Packages can be added later without major changes to the existing codebase?

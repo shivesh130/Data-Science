@@ -1,3 +1,125 @@
+#swapping
+def swap(A,B):
+    print("current A is",A,"b is",B)
+    A,B = B,A
+    print("swaping is done")
+    print("this is A",A,"this is B",B)
+# print(swap(2,4))   
+
+
+
+# Write a program to find the second largest number in a list without using sort(), max(), or min().
+
+def sec_largest_num():
+    num = int(input("enter size of list: "))
+    ls =[]
+    for i in range(num):
+        ele = int(input("enter the element: "))
+        ls.append(ele)
+    if ls[0] > ls[1]:
+        largest = ls[0]  
+        sec_lag = ls[1]
+    else:
+        largest= ls[1]
+        sec_lag = ls[0]
+    for num in ls:       
+        if num > largest:
+            largest = num
+            sec_lag = largest
+        elif num> sec_lag and num != largest:
+            sec_lag=num
+    print("second lagest number of list: ",sec_lag)          
+
+                
+# sec_largest_num()
+
+
+# Write a program to remove duplicate elements from a list without using set(), while preserving the original order
+
+
+def find_dupl():
+    num = int(input("enter the size of element: "))
+    ls = []
+    for i in range(num):
+        ele = int(input("Enter your elment: "))
+        ls.append(ele)
+
+    new_ls = []
+    for i in ls:
+        if i not in new_ls:
+            new_ls.append(i)
+
+    print(new_ls)           
+
+
+# find_dupl()
+
+
+# Write a program to find all elements that occur exactly twice in a list.
+
+
+
+# def find_elements_occurring_twice(numbers):
+    
+#     counts = {}
+    
+#     for num in numbers:
+#         if num in counts:
+#             counts[num] += 1
+#         else:
+#             counts[num] = 1
+            
+
+#     twice_elements = []
+#     for num, count in counts.items():
+#         if count == 2:
+#             twice_elements.append(num)
+            
+#     return twice_elements
+
+
+# sample_list = [4, 3, 2, 7, 8, 9, 3, 1, 3, 9, 9]
+# result = find_elements_occurring_twice(sample_list)
+
+# print("Original List:", sample_list)
+# print("Elements occurring exactly twice:", result)
+
+
+# Write a program to find the first non-repeating element in a list.
+
+def np():
+    list1 = [2,3,2,7,5,3,43]
+    new_list = []
+
+    for i in list1:
+        if list1.count(i)==1:
+            new_list.append(i)
+                
+    print(new_list)
+# np()                                                                                                                                        
+
+
+# Write a program to find the frequency of every character in a string without using collections.Counter.
+
+def frequency():
+    string = input("enter the string: ")
+    list1 = list(string)
+
+
+    for i in list1:
+        frequency = 0
+        for j in range(len(list1)):
+            if i == list1[j]:
+                frequency +=1
+        print(f"frquency of {i} is :{frequency}")    
+
+
+# frequency()
+
+
+# Create a BankAccount class supporting deposit, withdrawal, balance checking, and transaction history. Prevent invalid withdrawals.
+
+
 from datetime import datetime
 
 class BankAccount:
@@ -84,3 +206,7 @@ while True:
     else:
         print("Choose an option that is between 1-5")  
     print("\n" + "-"*40 + "\n") 
+
+
+
+

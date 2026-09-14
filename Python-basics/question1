@@ -1,0 +1,86 @@
+from datetime import datetime
+
+class BankAccount:
+    def __init__(self, account_holder, balance=0):
+        self.balance = balance
+        self.account_holder = account_holder
+        self.history = []
+
+    def deposit(self, amount):
+        if amount < 0:
+            print("The amount cannot be less than zero")
+            return False
+        else:
+            self.balance = self.balance + amount         
+            self.record_transaction("deposit", amount)
+            print(f"The deposited amount is {amount}.\nThe new balance is {self.balance}")
+            return True
+
+    def withdraw(self, amount):  
+        if amount > self.balance:
+            print("The account has insufficient balance. Enter amount less or equal to the remaining balance.")
+            return False
+        elif amount < 0:
+            print("The amount cannot be less than 0")
+            return False
+        else:
+            self.balance = self.balance - amount
+            self.record_transaction("withdraw", amount)
+            print(f"The withdrawn amount is {amount}.\nNew balance is: {self.balance:.2f}")
+            return True
+
+    def check_balance(self):
+        print("The current balance this account holds is:", self.balance)
+        return self.balance
+        
+    def show_transaction_history(self):
+        if not self.history:
+            print("No transaction done yet")
+            return
+        else:
+            print(f"Transaction history of account holder: {self.account_holder}")
+            for item in self.history:
+                print(item)
+
+    def record_transaction(self, transaction_type, amount):
+        time = datetime.now()
+        record_entry = f"[{time}] {transaction_type}: {amount}, balance: {self.balance}"
+        self.history.append(record_entry)
+
+
+name = input("Enter account holder name: ")
+while True:
+    initial_balance = int(input("Enter your initial balance: "))
+    if initial_balance < 0:
+        print("Enter valid balance")
+        continue
+    break
+
+account = BankAccount(name, initial_balance)
+
+while True:
+    menu = """
+1. Deposit
+2. Withdrawal
+3. Check balance
+4. Transaction history
+5. Exit
+"""
+    print(menu)
+    choice = int(input("Choose any one of the options: "))
+    if choice == 1:
+        amount = int(input("Enter deposit amount: "))
+        account.deposit(amount)
+    elif choice == 2:
+        amount = int(input("Enter withdrawal amount: "))
+        account.withdraw(amount)
+    elif choice == 3:
+        account.check_balance()
+    elif choice == 4:
+        account.show_transaction_history()
+    elif choice == 5:
+        print(f"Thank you for using our service, {name}!")
+        break 
+    else:
+        print("Choose an option that is between 1-5")  
+    print("\n" + "-"*40 + "\n") 
